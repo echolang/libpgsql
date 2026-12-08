@@ -15,7 +15,7 @@ A PostgreSQL client for Echo. Protocol 3.0 and 3.2 over libtcp: login, queries, 
 From your project directory:
 
 ```bash
-epm add echolang/libpgsql --git https://github.com/echolang/libpgsql --range ^0.1
+epm add echolang/libpgsql
 ```
 
 That writes a `#[requires:]` line and vendors the sources. libtcp and libcrypto come along as requires. Echo sees the `pgsql` namespace as soon as the module loads. There is no C of its own.
