@@ -1,26 +1,38 @@
 {
-  "lockVersion": 2,
+  "lockVersion": 3,
   "packages": [
     {
       "name": "echolang/libcrypto",
       "version": "0.3.3",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libcrypto"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "3fba8f815d9e64bdad62e2b7182322061690ce39",
       "sha256": "967109386299591b31f1a257597e6931800e241435b3b81b959404149e49e343",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libcrypto/0.3.3",
+        "sha256": "885723f0973749e5eb969f4af3260498b6b4e2bafeb60329c7963e2d62e99412",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echolang/libtcp",
-      "version": "0.2.0",
+      "version": "0.2.3",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libtcp"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
-      "rev": "3f1fbf2875e3c37996d511278fca050c2d6b1c1c",
-      "sha256": "8089019088fe04060bc7527a86297a8d9d98df6ffe073c34008b37b35be80857",
+      "rev": "f8449f7048514fc6cd1287db1353b3437e6f62b2",
+      "sha256": "6ce318e853ee8fd05d36820383e6f737ccb07adba0ae6f1c35d7c0b15140e558",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libtcp/0.2.3",
+        "sha256": "25f6092e831c0e3d953c73d6df41d864c019d13949e0e75f4f7965d5b7e306a2",
+        "path": ""
+      },
       "requires": []
     }
   ]
