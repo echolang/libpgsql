@@ -30,7 +30,7 @@ public struct RowView
     internal constructor(Columns $columns)
     {
         $this->columns = $columns;
-        $this->packet = string::view(null, 0);
+        $this->packet = noBytes();
         $this->starts = array<uint32>();
         $this->sizes = array<uint32>();
         $this->on = false;
@@ -250,7 +250,7 @@ public struct RowView
      */
     internal function leave() : void
     {
-        $this->packet = string::view(null, 0);
+        $this->packet = noBytes();
         $this->on = false;
     }
 
@@ -273,5 +273,15 @@ public struct RowView
         if ($at >= $this->count()) {
             die("pgsql::RowView has {$this->count()} columns, not {$at + 1}");
         }
+    }
+}
+
+/**
+ * The view of no bytes, for a row view that stands on no row.
+ */
+private function noBytes() : string::view
+{
+    unsafe {
+        return string::view(null, 0);
     }
 }
